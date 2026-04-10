@@ -1,0 +1,933 @@
+/* الإعدادات العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #A9C5DE; /* اللون السماوي من الصورة */
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #B7E1F2;
+    font-size: 20px;
+   
+}
+
+.logo img {
+    height: 85px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 90px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+
+}
+.nav-links a:hover {
+    color: #6C5CA7;
+}
+
+.hire-me {
+    background-color: #6C5CA7; /* اللون البنفسجي */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+.hire-me:hover {
+    background-color: #554691; /* لون أغمق عند المرور */
+}
+.hire-me a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+
+/* -----------------------sec1-------------------------------------------- */
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 8%;
+    min-height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #222;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #6C5CA7;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #333;
+    max-width: 500px;
+    min-height: 3em; /* لتجنب قفز العناصر أثناء الكتابة */
+    line-height: 1.6;
+}
+
+/* الأزرار */
+.hero-btns {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-work {
+    background-color: #6C5CA7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-work:hover{
+    background-color: #554691;
+} 
+.btn-work a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-contact {
+    background-color: white;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.btn-contact:hover {
+    background-color:rgb(240, 230, 230) ;
+}
+.btn-contact a{
+    text-decoration:none;
+    color:#6C5CA7;
+    font-weight:600;
+}
+
+/* الصورة */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    
+
+}
+
+
+.img-container {
+    width: 350px;
+    height: 450px;
+    background-color: #333; /* احتياطي */
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.img-container img:hover {
+        transition: transform 0.3s ease;
+        transform: scale(1.05);
+
+      
+        
+    
+}
+
+
+/* ---------------------------sec2--------------------------------- */
+
+/* About Section Styles */
+.about-section {
+    padding: 80px 8%;
+    background-color: #B7E1F2; /* نفس خلفية القسم الأول لضمان الاستمرارية */
+}
+
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* تنسيق الصورة */
+.about-image-side {
+    flex: 1;
+}
+
+.code-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.code-card img {
+    width: 100%;
+    display: block;
+}
+
+.code-card img:hover {
+        transition: transform 0.3s ease;
+        transform: scale(1.05);
+        
+    
+}
+
+/* تنسيق النصوص */
+.about-text-side {
+    flex: 1.5;
+}
+
+.about-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.about-description {
+    line-height: 1.8;
+    color: #333;
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* شبكة المعلومات (التعليم والخبرة) */
+.about-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 90px;
+}
+
+.info-column h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* .info-item .icon {
+    font-size: 1.5rem;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+.item-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #222;
+}
+
+.item-sub {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* تحسين التجاوب للهواتف */
+@media (max-width: 968px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .about-info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-image-side {
+        margin-bottom: 30px;
+    }
+}
+
+/* تجعل العنوان والشريط على سطر واحد */
+.title-wrapper {
+    display: flex;
+    align-items: center; /* لمحاذاة الشريط مع نص العنوان عمودياً */
+    gap: 15px; /* مسافة بين النص والشريط */
+}
+
+/* تعديل حاوية الشريط لتناسب الوضع الجديد */
+.level-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-grow: 1; /* لجعل الشريط يأخذ المساحة المتبقية إذا أردت */
+    max-width: 120px; /* تحديد عرض مناسب بما أنه بجانب النص */
+}
+
+.progress-bar {
+    flex: 1; /* لملء المساحة المتاحة داخل الحاوية */
+    height: 6px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+}
+
+.level-percent {
+    font-size: 11px;
+    color: #888;
+    font-weight: bold;
+}
+
+/* إزالة الـ margin القديم إذا كان موجوداً لضمان دقة المحاذاة */
+.item-title {
+    margin: 0;
+}
+
+/* -----------------------sect3--------------------------------------------- */
+
+/* Skills Section Styles */
+.skills-area {
+    padding: 100px 8%;
+    background-color: #A9C5DE; /* الحفاظ على لون الخلفية الموحد */
+    text-align: center;
+}
+
+.skills-header {
+    margin-bottom: 60px;
+}
+
+.skills-main-title {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.skills-intro {
+    color: #444;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* حاوية البطاقات */
+.skills-cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            /* background-color: #f9f9f9; */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* تنسيق البطاقة */
+        .skill-card {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 25px;
+            text-align: left; /* المحاذاة لليسار بناءً على طلبك */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* الحاوية الجديدة للأيقونة والعنوان بجانب بعضهما */
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* تنسيق صندوق الأيقونة */
+        .skill-icon-box {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0; /* لمنع انكماش الأيقونة */
+        }
+
+        /* ألوان الخلفيات المختلفة للأيقونات */
+        .box-purple { background-color: #F0E6FF; }
+        .box-blue   { background-color: #E6F0FF; }
+        .box-light  { background-color: #FFF9E6; }
+
+        .skill-symbol {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #6C5CA7;
+        }
+
+        /* تنسيق العنوان */
+        .skill-card-title {
+            font-size: 1.25rem;
+            color: #1a1a1a;
+            margin: 0; /* إزالة الهوامش الافتراضية */
+        }
+
+        /* تنسيق نص الشرح */
+        .skill-card-text {
+            color: #555;
+            line-height: 1.6;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+/* تحسين التجاوب للهواتف */
+@media (max-width: 768px) {
+    .skills-area {
+        padding: 60px 5%;
+    }
+    
+    .skills-main-title {
+        font-size: 2rem;
+    }
+}
+/* ------------------------sec4------------------------------------------- */
+
+
+/* تنسيق القسم العام */
+.tech-tools-section {
+    padding: 80px 8%;
+    background-color: #B7E1F2;
+    text-align: center;
+}
+
+.tools-title {
+    font-size: 2.2rem;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+}
+
+/* الحاوية التي ستجمع المستطيلات */
+.tech-tags-container {
+    display: flex;
+    flex-wrap: wrap; /* للسماح للعناصر بالنزول لسطر جديد تلقائياً */
+    justify-content: center; /* توسيط العناصر */
+    gap: 15px; /* المسافة بين المستطيلات */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* تنسيق المستطيل الواحد */
+.tech-tag {
+    background-color: #97B6D3; /* لون أغمق قليلاً من الخلفية لتمييزه */
+    color: #4A3A8A; /* لون بنفسجي غامق للنص */
+    padding: 12px 25px;
+    border-radius: 50px; /* جعل الزوايا منحنية بالكامل */
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+/* تأثير عند مرور الماوس (اختياري) */
+.tech-tag:hover {
+    background-color: #6C5CA7;
+    color: white;
+    transform: scale(1.05);
+}
+/* ---------------------sect5----------------------------------------- */
+
+.portfolio-section {
+    padding: 80px 8%;
+    background-color: #A9C5DE;
+    text-align: center;
+}
+
+.portfolio-header {
+    margin-bottom: 50px;
+}
+
+.portfolio-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.portfolio-subtitle {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #444;
+}
+
+/* شبكة المشاريع */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* عمودين في الصف */
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-img-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.project-info p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* التاجات الصغيرة داخل البطاقة */
+.project-tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.project-tags span {
+    background: #f0f0f0;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    color: #555;
+}
+
+/* رابط View Case Study */
+.case-study-link {
+    text-decoration: none;
+    color: #6C5CA7;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.case-study-link:hover {
+    text-decoration: underline;
+}
+
+/* الزر السفلي الكبير */
+.all-projects-wrapper {
+    margin-top: 40px;
+}
+
+.btn-all-projects {
+    background-color: #6C5CA7;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.btn-all-projects:hover {
+    background-color: #554691;
+}
+
+/* التجاوب للهواتف */
+@media (max-width: 850px) {
+    .projects-grid {
+        grid-template-columns: 1fr; /* عمود واحد فقط على الشاشات الصغيرة */
+    }
+}
+
+/* ----------------sect6-------------------------------------------------------- */
+.contact-area {
+    padding: 100px 8%;
+    background-color: #B7E1F2;
+    text-align: center;
+}
+
+.contact-header {
+    margin-bottom: 50px;
+}
+
+.contact-main-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 30px;
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* بطاقة المعلومات (اليسرى) */
+.contact-info-card {
+    flex: 1; /* أصغر قليلاً */
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact-method {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-icon {
+    font-size: 1.2rem;
+    background: #F0EDFF;
+    padding: 10px;
+    border-radius: 10px;
+    color: #6C5CA7;
+}
+
+.social-icons-list {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+.social-link i {
+            font-size: 24px;
+            color: #555;
+            margin: 10px;
+        }
+
+.linkedin { background: #0077b5; }
+.twitter { background: #1da1f2; }
+.whatsapp { background: #25d366; }
+.github { background: #333; }
+
+.social-link:hover { transform: scale(1.1); }
+
+/* بطاقة النموذج (اليمنى) */
+.contact-form-card {
+    flex: 1.5; /* أكبر قليلاً كما طلبت */
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    background: #fcfcfc;
+}
+
+.full-width { margin-bottom: 20px; }
+
+.textarea-field {
+    height: 150px;
+    resize: none;
+    margin-bottom: 20px;
+}
+
+.submit-msg-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #6C5CA7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-msg-btn:hover {
+    background-color: #554691;
+}
+
+/* التجاوب للهواتف */
+@media (max-width: 900px) {
+    .contact-wrapper {
+        flex-direction: column;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+/* -------------------footer--------------------------------------- */
+/* Footer Styles */
+.main-footer {
+    padding: 40px 0;
+    background-color: #A9C5DE; /* نفس درجة اللون السماوي المستخدمة في الموقع */
+    text-align: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.05); /* خط بسيط جداً لفصل التذييل */
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* مسافة بسيطة بين السطرين */
+}
+
+.footer-eng-name {
+    font-size: 1.2rem;
+    font-weight: 800; /* خط عريض جداً */
+    color: #000000;
+    margin: 0;
+}
+
+.footer-quote {
+    font-size: 1rem;
+    font-weight: 700; /* خط عريض */
+    color: #000000;
+    margin: 0;
+}
+
+/* تحسين المظهر للشاشات الصغيرة */
+@media (max-width: 600px) {
+    .footer-eng-name {
+        font-size: 1rem;
+    }
+    .footer-quote {
+        font-size: 0.9rem;
+    }
+}
+
+/* ----------------------MEDIAAAAAAA----------------------------------------------- */
+
+/* -----------------------------------------------------------
+   RESPONSIVE DESIGN (Media Queries)
+----------------------------------------------------------- */
+
+/* 1. للشاشات المتوسطة (Tablets) - أقل من 1024px */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 40px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .img-container {
+        width: 300px;
+        height: 400px;
+    }
+}
+
+/* 2. للشاشات الأقل من 900px (بداية وضع الموبايل/التابلت الرأسي) */
+@media (max-width: 900px) {
+    /* تحويل الهيرو إلى عمود واحد */
+    .hero {
+        flex-direction: column-reverse; /* الصورة فوق النص أو العكس حسب الرغبة */
+        text-align: center;
+        gap: 40px;
+        padding-top: 100px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content p {
+        margin: 0 auto;
+    }
+
+    .hero-btns {
+        justify-content: center;
+    }
+
+    .hero-image {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* النافبار للهواتف */
+    .nav-links {
+        display: none; /* يفضل لاحقاً إضافة قائمة Burger Menu */
+    }
+
+    /* قسم About */
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text-side {
+        width: 100%;
+    }
+
+    .about-description {
+        text-align: center;
+    }
+
+    .title-wrapper {
+        justify-content: center;
+    }
+}
+
+/* 3. للشاشات الصغيرة جداً (Mobile) - أقل من 600px */
+@media (max-width: 600px) {
+    /* تقليل أحجام الخطوط */
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .skills-main-title, .about-title, .portfolio-title, .contact-main-title {
+        font-size: 1.8rem;
+    }
+
+    /* تعديل حاوية البطاقات لتناسب عرض الموبايل */
+    .skills-cards-container {
+        padding: 10px;
+        grid-template-columns: 1fr; /* بطاقة واحدة في السطر */
+    }
+
+    .skill-card {
+        padding: 20px;
+    }
+
+    /* تعديل قسم الأدوات التقنية */
+    .tech-tags-container {
+        gap: 10px;
+    }
+
+    .tech-tag {
+        padding: 8px 18px;
+        font-size: 0.85rem;
+    }
+
+    /* تعديل الفورم وقسم التواصل */
+    .contact-info-card, .contact-form-card {
+        padding: 20px;
+    }
+
+    .form-row {
+        gap: 10px;
+    }
+
+    /* الهوامش العامة */
+    section {
+        padding: 50px 5% !important;
+    }
+
+    /* تنسيق الصورة الشخصية في الهيرو لتناسب الموبايل */
+    .img-container {
+        width: 250px;
+        height: 330px;
+    }
+
+    /* تعديل أزرار الهيرو */
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-work, .btn-contact {
+        width: 100%;
+    }
+}
+
+/* 4. تعديلات إضافية خاصة بالـ Grid للمشاريع */
+@media (max-width: 480px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-eng-name {
+        font-size: 0.9rem;
+    }
+
+    .footer-quote {
+        font-size: 0.8rem;
+    }
+}
+
+
+
